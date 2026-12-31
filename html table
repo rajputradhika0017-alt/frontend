@@ -1,0 +1,71 @@
+<DOCTYPE html>
+<html>
+<head>
+    <title>HTML Table</title>
+    <style>
+      table, th, td{
+        border: 2px solid black;
+        border-collapse:collapse;
+        padding: 10px;
+        text-align: center;
+      }
+
+      
+</style>
+</head>
+<body>
+    <h2>student information table</h2>
+
+<table style="width:100%">
+
+    <tr>
+        <th>roll no</th>
+        <th>Name</th>
+        <th>class</th>
+        <th>english</th>
+        <th>hindi</th>
+        <th>maths</th>
+        <th>science</th>
+        <th>computer</th>
+        <th>total</th>
+        <th>Result</th>
+
+    </tr>
+    
+
+        <tr>
+<th>1</th>
+<th>rahul</th>
+<th>BCA</th>
+<th>80</th>
+<th>75</th>
+<th>85</th>
+<th>90</th>
+<th>88</th>
+<th>418</th>
+<th>pass</th>
+        </tr>
+<tr>
+<td>2</td>
+<td>priya</td>
+<td>BCA</td>
+<td>85</td>
+<td>80</td>
+<td>90</td>
+<td>85</td>
+<td>95</td>
+<td>435</td>
+<td>pass</td>
+
+
+</td>
+</body>
+
+
+
+
+
+
+
+
+    </html>
